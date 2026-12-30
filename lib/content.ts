@@ -1,5 +1,5 @@
 // Single source of truth for site copy. Update here — every section reads from this file.
-// Grounded in Resume Version B and this project's actual repos; nothing here should
+// Grounded in Carlo Menoro - CV.pdf and this project's actual repos; nothing here should
 // claim more than what's documented in WIA_Executive_Interview_Project / the dataset
 // and platform repos this portfolio describes.
 
@@ -7,30 +7,30 @@ export type Status = "Complete" | "In Development" | "Architecture Complete" | "
 
 export const site = {
   name: "Carlo Menoro",
-  title: "Senior Business Intelligence Analyst & Analytics Specialist",
-  titleShort: "Senior Business Intelligence & Analytics Professional",
-  supportingLine: "Business Intelligence • Power BI • SQL • Python • Power Platform • AI-Assisted Automation",
-  location: "Philippines",
-  email: "plukcarlo.menoro@gmail.com",
+  title: "AI & Automation | Business Intelligence | Data Analytics",
+  titleShort: "Data Analytics & Automation Professional",
+  supportingLine: "Power BI • SQL • Python • Google Apps Script • AI-Assisted Automation",
+  location: "Metro Manila, Philippines",
+  email: "plukcarlomenoro@gmail.com",
   github: "https://github.com/DAcarlomenoro-coder",
   linkedin: null as string | null, // no LinkedIn URL has been provided — omit until one exists
   resumeFile: "/resume/Carlo_Menoro_Senior_BI_Analytics_Resume.pdf",
-  siteUrl: "https://analytics-engineering-portfolio-one.vercel.app",
+  siteUrl: "https://carlo-menoro-professional-portfolio.vercel.app",
   // No headshot has been provided yet — Avatar renders initials until a real
   // photo is added at public/photo.jpg (then set this to "/photo.jpg").
   photo: null as string | null,
   versionANote:
-    "This site is the technical companion to my primary Business Intelligence resume and portfolio (Version A), which covers BI leadership, governance, and executive reporting in more depth. This site adds detail on where I'm expanding next — Analytics Engineering, the Microsoft Power Platform, and AI-assisted solution design.",
+    "Education: Bachelor of Science in Entrepreneurship, NBS College, Quezon City (2018–2022). Magna Cum Laude, Pioneer Valedictorian, CGPA 3.80; former President and Event Management Chairman, Student Entrepreneurs’ Society.",
 };
 
 export const seo = {
-  title: "Carlo Menoro — Senior Business Intelligence Analyst & Analytics Specialist",
+  title: "Carlo Menoro — AI & Automation | Business Intelligence | Data Analytics",
   description:
-    "Portfolio of Carlo Menoro, DataCamp Certified Data Analyst and Senior Business Intelligence Analyst: 5+ years transforming business processes through analytics, reporting, and intelligent automation — Power BI, SQL, Python, and AI-assisted solution design.",
+    "Portfolio of Carlo Menoro, a DataCamp Certified Data Analyst with 5+ years of reporting, data quality, workflow improvement, and AI-assisted automation experience.",
   keywords: [
     "DataCamp Certified Data Analyst",
     "Business Intelligence",
-    "Senior Business Intelligence Analyst",
+    "AI Automation",
     "Analytics Specialist",
     "Data Analytics",
     "Power BI",
@@ -50,10 +50,10 @@ export const seo = {
 };
 
 export const summary = {
-  heading: "Senior BI and analytics expertise, expanding deliberately into what's next.",
+  heading: "Transforming business processes with analytics and AI-assisted automation.",
   body: [
-    "I'm a Senior Business Intelligence Analyst with 5+ years of experience delivering executive reporting, dashboard development, data quality, data governance, KPI reporting, reporting automation, and operational analytics — mainly through SQL and Power BI, with Python and AI-assisted workflows supporting the work naturally as needed.",
-    "Alongside that core BI practice, I'm intentionally expanding into Analytics Engineering, the Microsoft Power Platform, and AI-assisted enterprise solutions — documented on this site as a developing specialization, not existing production experience.",
+    "I'm a business intelligence and data analytics professional with 5+ years of experience in reporting, data quality, workflow improvement, and AI-assisted automation across healthcare, finance, CRM, and AI data environments.",
+    "I use AI-assisted workflow design, SQL, Python, Power BI, Excel, Google Workspace, and Google Apps Script to identify repetitive work, improve processes, validate outputs, document workflows, and translate technical solutions into practical guidance for stakeholders.",
   ],
   notOverstating:
     "I'm explicit throughout this site about what's current BI experience, what's a developing specialization, and what's a concept — see the status label on every project and capability.",
@@ -96,7 +96,7 @@ export const businessValue = {
   eyebrow: "How I Create Business Value",
   intro: "Organized around outcomes, not tools — every item below ties back to specific work in my Professional Experience or Projects.",
   items: [
-    { title: "Improving Data Quality", detail: "Led enterprise-level Salesforce data validation at N2S, raising team data accuracy to a sustained 98%." },
+    { title: "Improving Data Quality", detail: "Evaluated AI datasets and metadata at Appen and developed data validation solutions for reporting accuracy." },
     { title: "Strengthening Data Governance", detail: "CRM health standards, structured QA workflows, and reporting standards built to hold up under audit, not just look good in a demo." },
     { title: "Automating Manual Processes", detail: "Replaced manual Excel and internal-system workflows with automated reporting at Vector — real hours saved, not just a cleaner spreadsheet." },
     { title: "Increasing Reporting Efficiency", detail: "Daily, weekly, and monthly KPI reporting engineered to run consistently instead of being rebuilt by hand each cycle." },
@@ -122,7 +122,7 @@ export const careerDirection = {
   eyebrow: "Career Direction",
   title: "Where my Business Intelligence foundation is intentionally headed next.",
   intro:
-    "This is direction, not current employment experience. My professional background is Business Intelligence and Analytics — the areas below are where I'm deliberately investing my learning and personal project time right now.",
+    "Building on my BI, analytics, and automation experience, these are areas where I continue to deepen my skills through learning and project work. Power Platform tools beyond Power BI remain developing capabilities.",
   items: [
     { title: "Analytics Engineering", detail: "Dimensional modeling, validation frameworks, and configuration-driven data platforms, built on top of BI reporting fundamentals." },
     { title: "Microsoft Power Platform", detail: "Extending Power BI reporting into Power Automate, Power Apps, and Dataverse for governed, low-code business applications." },
@@ -153,27 +153,26 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    title: "Lead Data Quality Analyst",
-    company: "N2S Global Workforce Solutions LLC · Contract",
-    dates: "Sep 2025 – Jul 2026",
+    title: "Data Analytics Manager",
+    company: "Independent / Freelance – Project-Based",
+    dates: "Sep 2026 – Present",
     bullets: [
-      "Led end-to-end Salesforce customer-entity validation, strengthening data governance, mapping integrity, and structural control across the Atlassian engagement.",
-      "Built Power BI monitoring views and SQL-based validation queries that supported a rise in team data accuracy to a consistent 98%, through cross-functional calibration, structured coaching, and performance feedback.",
-      "Diagnosed systemic discrepancies through SQL-based QA audits and root-cause analysis, using Python-assisted scripts to speed up recurring validation checks and enable faster remediation.",
-      "Designed structured quality assurance workflows and Excel-based reporting standards that improved consistency and stakeholder confidence.",
-      "Aligned project stakeholders on data-quality priorities, CRM health standards, and process-improvement actions.",
+      "Manage project-based analytics, business intelligence, and reporting initiatives.",
+      "Design automated reporting workflows and dashboards using SQL, Python, Power BI, and Google Apps Script.",
+      "Develop data validation and process automation solutions to improve reporting accuracy and efficiency.",
+      "Translate business requirements into actionable insights and scalable analytical solutions.",
     ],
-    tech: ["Power BI", "SQL", "Python", "Excel", "CRM Data Quality", "Data Governance"],
+    tech: ["SQL", "Python", "Power BI", "Google Apps Script", "Data Validation", "Workflow Automation"],
   },
   {
     title: "Senior Data Analyst",
     company: "Vector Outsourcing Solutions Philippines Inc.",
-    dates: "May 2024 – Aug 2025",
+    dates: "May 2024 – Sep 2026",
     bullets: [
-      "Engineered daily, weekly, and monthly KPI reporting in Power BI and Excel, with DAX-based measures, that improved consistency and enabled faster operational decisions.",
+      "Engineered daily, weekly, and monthly KPI reporting in Power BI and Excel, using DAX-based measures to improve consistency and support faster operational decisions.",
       "Used Python and Google Apps Script to automate recurring reporting and reduce manual consolidation across Excel and Google Workspace workflows, shortening turnaround time and limiting processing error.",
       "Applied SQL-based analysis to convert medical-billing, insurance, and accounts-receivable data into financial and operational reporting for management planning.",
-      "Partnered with QA and operations leaders to validate performance data, identify trends, and drive process improvements.",
+      "Partnered with QA and operations leaders to validate performance data, identify trends, troubleshoot discrepancies, and drive process improvements.",
     ],
     tech: ["Power BI", "DAX", "SQL", "Python", "Excel", "Google Apps Script", "Google Workspace"],
   },
@@ -183,9 +182,8 @@ export const experience: ExperienceEntry[] = [
     dates: "Feb 2023 – Apr 2024",
     bullets: [
       "Analyzed financial and industry KPIs using SQL-based queries and Excel models to surface trends and support revenue-oriented business propositions.",
-      "Built supporting Power BI dashboards and reporting views used to advise C-suite leaders through executive reports, competitive research, and strategic presentation decks.",
-      "Used Python for lightweight data preparation and analysis where it sped up recurring reporting tasks.",
-      "Standardized cross-department data collection by coordinating stakeholders around shared business goals and reporting requirements.",
+      "Built supporting Power BI dashboards and reporting views used to advise leaders through executive reports, competitive research, and strategic presentation decks.",
+      "Used Python for lightweight data preparation and analysis and coordinated cross-department data collection around shared business goals.",
     ],
     tech: ["Power BI", "SQL", "Python", "Excel", "Financial Analytics", "Process Improvement"],
   },
@@ -194,12 +192,12 @@ export const experience: ExperienceEntry[] = [
     company: "Appen",
     dates: "Apr 2021 – Feb 2023",
     bullets: [
-      "Evaluated AI training datasets, metadata quality, and search relevance across multiple AI programs using SQL-based queries and Python-assisted validation scripts, ensuring dataset integrity and consistent operational quality.",
-      "Performed structured data validation, metadata auditing, and quality assurance using established evaluation frameworks, translating findings into Excel and Google Sheets quality reports and improvement recommendations for program stakeholders.",
-      "Analyzed quality trends, identified recurring issues, and collaborated with cross-functional stakeholders using Google Workspace to improve annotation consistency and operational efficiency.",
-      "Supported data governance initiatives through root-cause analysis and continuous process improvement — early groundwork for the data-quality and BI work that followed.",
+      "Evaluated AI training datasets, metadata quality, and search relevance across AI programs using structured validation and quality-review processes.",
+      "Performed data validation, metadata auditing, and quality assurance, translating findings into Excel and Google Sheets quality reports and improvement recommendations.",
+      "Analyzed quality trends, identified recurring issues, and collaborated with stakeholders to improve consistency and operational efficiency.",
+      "Supported data governance through root-cause analysis, documented feedback, and continuous process improvement.",
     ],
-    tech: ["SQL", "Python", "Excel", "Google Workspace", "AI Data Quality"],
+    tech: ["Excel", "Google Sheets", "Data Validation", "Metadata Auditing", "AI Data Quality"],
   },
 ];
 
@@ -291,40 +289,26 @@ export type Project = {
 
 export const featuredProjects: Project[] = [
   {
-    title: "Enterprise Sales Intelligence Platform (ESIP)",
+    title: "Enterprise Sales & Operations Dataset / Executive BI",
     status: "In Development",
-    categories: ["Analytics Engineering", "Data Engineering", "Power BI"],
-    businessChallenge:
-      "Enterprise sales & operations reporting is only as trustworthy as the data model underneath it — most reporting projects jump straight to dashboards without validating that foundation first.",
-    businessSolution:
-      "A configuration-driven, validated data platform (Kimball-modeled) built to be trustworthy before any dashboard sits on top of it — foundation-first, not dashboard-first.",
-    businessOutcome:
-      "In Development — the validated data foundation is built; the goal is a platform other reports (like the Executive Sales Performance Dashboard below) can build on without re-validating the data every time.",
-    description:
-      "A configuration-driven enterprise sales analytics platform built on a large-scale synthetic B2B manufacturing dataset, using Kimball dimensional modeling. Completed: the dataset architecture, dimensional model, validation framework, documentation, and supporting BI reporting work. The broader platform — the full semantic and reporting layer across all of it — remains in development.",
-    focus: [
-      "Configuration-driven architecture",
-      "Data validation",
-      "Synthetic enterprise dataset",
-      "Kimball dimensional modeling",
-      "Semantic reporting",
-      "Governance",
-      "Auditability",
-    ],
+    categories: ["Analytics Engineering", "Data Engineering", "Power BI", "Python", "Business Intelligence"],
+    note: "Dataset, validation framework and executive Power BI dashboard built; broader ESIP platform in development.",
+    businessChallenge: "Executive reporting depends on reliable data models and consistent KPI definitions.",
+    businessSolution: "A configuration-driven Python dataset generator and Kimball-style analytical model supporting Power Query ETL, DAX measures, validation, and executive Power BI reporting.",
+    businessOutcome: "The data foundation and standalone executive dashboard are complete; the broader platform remains in development.",
+    description: "Synthetic enterprise sales and operations dataset with a dimensional model, validation framework, reusable DAX measures, and executive Power BI reporting.",
+    focus: ["Python", "Kimball dimensional modeling", "Power Query", "DAX", "Power BI", "Data validation"],
   },
   {
-    title: "Executive Sales Performance Dashboard",
+    title: "Commerce Reporting Automation",
     status: "Complete",
-    categories: ["Power BI", "Business Intelligence"],
-    businessChallenge:
-      "Leadership needed a trustworthy, self-service view of sales and profitability performance without waiting on a manual report cycle.",
-    businessSolution:
-      "An interactive Power BI report with a reusable DAX measure library so every page uses the same KPI definitions, plus drill-through from summary KPIs to transaction-level detail.",
-    businessOutcome:
-      "A single source of truth for sales performance — no reconciling numbers that differ depending on which report or analyst produced them.",
-    description:
-      "A finished, standalone Power BI deliverable built from the ESIP dataset — sales, profitability, product, and regional performance with a reusable DAX measure library, executive KPI cards, and drill-through analysis. Distinct from the broader ESIP platform above, which is still in development as a whole.",
-    focus: ["Power BI", "DAX", "Executive dashboards", "KPI reporting", "Sales analytics", "Operational reporting"],
+    categories: ["Data Engineering", "AI Automation", "Business Intelligence"],
+    note: "Portfolio reporting workflow with synthetic commerce data.",
+    businessChallenge: "Manual reporting consolidation can introduce inconsistent KPI calculations.",
+    businessSolution: "A governed raw-to-clean reporting pipeline with documented normalization and validation rules, deterministic KPI aggregation, and automated testing.",
+    businessOutcome: "A repeatable, tested reporting workflow and clean analytical output.",
+    description: "A Google Sheets and Apps Script ETL pipeline with validated synthetic commerce data, deterministic KPI aggregation, and automated tests.",
+    focus: ["Google Sheets", "Google Apps Script", "Data Validation", "KPI Reporting", "Automated Testing"],
   },
   {
     title: "Commercial Analytics Dashboard",
@@ -338,7 +322,7 @@ export const featuredProjects: Project[] = [
     businessOutcome:
       "A deployed application stakeholders can open and explore directly — real evidence of shipped, usable output, not a screenshot.",
     description:
-      "An executive dashboard analyzing revenue, gross profit, promotions, channels, products, and country performance — deployed as a live, interactive Streamlit application using portfolio-safe synthetic data. No private client, customer, or employer information is displayed.",
+      "An executive dashboard analyzing revenue, gross profit, net profit, promotions, channels, products, and country performance — deployed as a live, interactive Streamlit application using portfolio-safe synthetic data. No private client, customer, or employer information is displayed.",
     focus: ["Python", "Pandas", "Plotly", "Streamlit", "Commercial analytics"],
     links: [
       { label: "Live application", href: "https://commercial-intelligence-portal.plukcarlo-menoro.chatgpt.site" },
@@ -357,7 +341,7 @@ export const featuredProjects: Project[] = [
     businessOutcome:
       "Architecture Complete — the design de-risks the build phase before a line of code is written; no application exists yet, so there's no production outcome to report.",
     description:
-      "A designed (not yet built) system for AI-assisted product enrichment from supplier photos, with a human-in-the-loop review and approval workflow, product governance, and full audit history. Solution architecture, data model, and integration design are complete; a mocked-data prototype is the next planned phase — no application code exists yet.",
+      "An AI-assisted PIM concept with solution architecture, data model, AI pipeline, and governance framework for supplier product identification, metadata extraction, and Shopify listing workflows. Human-in-the-loop approval and audit history are built into the design; the prototype remains planned.",
     focus: [
       "AI-assisted product enrichment",
       "Human review workflow",
@@ -394,14 +378,6 @@ export const additionalCaseStudies = [
     description:
       "Automated financial reconciliation and balance-monitoring system for patient-ledger monitoring, revenue reconciliation, adjustments, and exception review.",
     tech: ["Google Sheets", "Google Apps Script", "Excel", "Reporting Automation"],
-  },
-  {
-    title: "Operational Reporting Automation",
-    status: "Implemented Workflow" as const,
-    categories: ["Data Engineering", "Business Intelligence"] as ProjectCategory[],
-    description:
-      "A governed ETL pipeline (Google Sheets + Apps Script) moving synthetic commerce data through validation into clean analytical tables, deterministic KPI aggregation, and a 5-page interactive dashboard. 43 of 43 automated tests passing.",
-    tech: ["Google Apps Script", "Google Sheets", "Workflow Automation"],
   },
   {
     title: "SQL Business Analytics Portfolio",
@@ -445,37 +421,18 @@ export const aiAutomation = {
 };
 
 export const coreCapabilities = [
-  "Business Intelligence",
-  "Analytics Engineering",
-  "Microsoft Power Platform",
-  "Power BI",
-  "Power Automate",
-  "Power Apps",
-  "Dataverse",
-  "SQL",
-  "Python",
-  "Power Query",
-  "DAX",
-  "Data Validation",
-  "Data Governance",
-  "Workflow Automation",
-  "Low-Code Application Design",
-  "Executive Reporting",
-  "Dashboard Development",
-  "Stakeholder Management",
-  "AI-Assisted Solution Design",
+  "AI-Assisted Automation", "Workflow Automation", "Process Improvement", "Prompt Development",
+  "Reporting Automation", "Business Intelligence", "SQL", "Python", "Power BI", "DAX", "Excel",
+  "Google Sheets", "Google Apps Script", "Google Workspace", "Data Validation", "Data Quality",
+  "KPI Reporting", "Documentation", "Stakeholder Management", "Root-Cause Analysis", "CRM Data Quality",
 ];
 
 export const techStack = [
-  { category: "Business Intelligence", items: ["Power BI", "DAX", "Power Query", "Excel"] },
-  { category: "Data & Analytics", items: ["SQL", "PostgreSQL", "Python", "Pandas", "Kimball Dimensional Modeling"] },
-  {
-    category: "Microsoft Power Platform",
-    items: ["Power BI", "Power Automate", "Power Apps", "Dataverse", "Microsoft 365 Integration", "SharePoint Integration"],
-  },
-  { category: "Automation", items: ["Streamlit", "VBA", "Google Apps Script", "Workflow Automation"] },
-  { category: "Engineering", items: ["Git", "GitHub", "VS Code", "Configuration-driven Development", "Testing", "Documentation"] },
-  { category: "AI-Assisted Development", items: ["Claude", "ChatGPT", "AI-Assisted Software Engineering Practices"] },
+  { category: "AI & Automation", items: ["AI-assisted workflow design", "Google Apps Script", "Automation", "Human-in-the-loop review", "Prompt development"] },
+  { category: "Data & Analytics", items: ["SQL", "PostgreSQL", "Python", "Pandas", "NumPy", "Excel", "Google Sheets"] },
+  { category: "Business Intelligence", items: ["Power BI", "Power Query", "DAX", "Dashboard Design", "Semantic Models", "Data Modeling", "Executive Reporting"] },
+  { category: "Tools & Collaboration", items: ["Git", "GitHub", "VS Code", "Jira", "Google Workspace"] },
+  { category: "Developing Power Platform Skills", items: ["Power Automate", "Power Apps", "Dataverse"] },
 ];
 
 // ============================================================
@@ -538,8 +495,8 @@ export const certifications: Certification[] = [
     whatLearned:
       "The certification's practical exam required building a technical report for a data-science-manager audience and then adapting the same findings into a non-technical presentation — the same translation between technical depth and stakeholder-facing communication that executive reporting requires day to day, assessed under exam conditions rather than self-reported.",
     realWorldApplication:
-      "Directly the discipline behind every stakeholder-facing deliverable in my Professional Experience — executive reports at JACCS, KPI reporting at Vector, and the governance/reporting standards I led at N2S — and the same translation-to-audience skill behind every project write-up on this site.",
-    relatedProjects: ["Executive Sales Performance Dashboard", "Commercial Analytics Dashboard", "SQL Business Analytics Portfolio"],
+      "Directly the discipline behind every stakeholder-facing deliverable in my Professional Experience — executive reports at JACCS, KPI reporting at Vector, and structured data-quality review at Appen — and the same translation-to-audience skill behind every project write-up on this site.",
+    relatedProjects: ["Enterprise Sales & Operations Dataset / Executive BI", "Commercial Analytics Dashboard", "SQL Business Analytics Portfolio"],
   },
   {
     slug: "datacamp-sql-associate",
@@ -571,8 +528,8 @@ export const certifications: Certification[] = [
     whatLearned:
       "Writing and reasoning through SQL under exam conditions — cleaning and standardizing relational data, converting data types, joining across multiple tables, filtering, and building aggregations that answer a specific business question rather than just returning a technically correct result set.",
     realWorldApplication:
-      "The same SQL discipline shows up directly in my Professional Experience — QA validation queries and root-cause analysis at N2S, and the SQL-based reporting behind KPI and financial analysis at Vector and JACCS.",
-    relatedProjects: ["SQL Business Analytics Portfolio", "Executive Sales Performance Dashboard"],
+      "The same SQL discipline shows up directly in my Professional Experience — SQL-based reporting behind KPI and financial analysis at Vector and JACCS, and project-based reporting automation.",
+    relatedProjects: ["SQL Business Analytics Portfolio", "Enterprise Sales & Operations Dataset / Executive BI"],
   },
   {
     slug: "ibm-bi-essentials",
@@ -598,8 +555,8 @@ export const certifications: Certification[] = [
     whatLearned:
       "How BI programs are structured end to end — from defining KPIs and reporting requirements through dashboard design and decision support — and the shared vocabulary to talk with stakeholders about BI maturity, not just build the reports.",
     realWorldApplication:
-      "Directly underneath my day-to-day work: KPI design and executive reporting at N2S, Vector, and JACCS, and the governance/KPI-definition discipline behind the Enterprise Sales Intelligence Platform.",
-    relatedProjects: ["Enterprise Sales Intelligence Platform (ESIP)", "Executive Sales Performance Dashboard"],
+      "Directly underneath my day-to-day work: KPI reporting at Vector and JACCS and independent analytics projects, and the governance/KPI-definition discipline behind the Enterprise Sales Intelligence Platform.",
+    relatedProjects: ["Enterprise Sales & Operations Dataset / Executive BI"],
   },
   {
     slug: "datacamp-ai-for-data-analysts",
@@ -665,6 +622,7 @@ export const professionalLearning = [
 ];
 
 export const professionalLearningFuture: FutureCredential[] = [
+  { provider: "Google Advanced Data Analytics Professional Certificate", status: "In Progress" },
   { provider: "Coursera Professional Certificates", status: "Future Goal" },
   { provider: "DataCamp Skill Tracks", status: "In Progress" },
   { provider: "Microsoft Learn Achievements", status: "Future Goal" },
@@ -690,6 +648,7 @@ export const roadmap = {
     { title: "Certified Data Analyst", provider: "DataCamp", date: "Aug 2026" },
   ],
   inProgress: [
+    { title: "Google Advanced Data Analytics Professional Certificate", detail: "In progress" },
     { title: "Microsoft Power BI", detail: "Deepening semantic modeling and DAX beyond current reporting work" },
     { title: "Microsoft Fabric", detail: "Understanding the unified data platform Power BI now sits inside" },
     { title: "Python", detail: "Extending automation and validation scripting beyond current ad hoc use" },
@@ -708,17 +667,17 @@ export const roadmap = {
 // ============================================================
 
 export const whyWorkWithMe = [
-  { title: "Business-first thinking", detail: "Every dashboard and query starts from the business question — KPI design at N2S, Vector, and JACCS was always in service of a specific decision, not a technical exercise." },
-  { title: "SQL expertise", detail: "DataCamp SQL Associate–certified, with SQL-based validation and reporting work across every role since 2021." },
-  { title: "Business Intelligence", detail: "5+ years building executive dashboards and reporting layers people actually rely on, backed by IBM BI Essentials." },
+  { title: "Business-first thinking", detail: "Every dashboard and query starts from the business question — KPI design at Vector and JACCS was always in service of a specific decision, not a technical exercise." },
+  { title: "SQL expertise", detail: "DataCamp SQL Associate–certified, with SQL-based reporting, validation, and analytics across my BI and project-based work." },
+  { title: "Business Intelligence", detail: "5+ years of professional experience in reporting, data quality, workflow improvement, and analytics, backed by IBM BI Essentials." },
   { title: "Reporting automation", detail: "Replaced manual Excel and internal-system workflows with automated reporting at Vector — measured in hours saved, not just cleaner spreadsheets." },
   { title: "Dashboard development", detail: "Power BI and Streamlit dashboards shipped from KPI definition through to a deployed, usable interface — not just static exports." },
   { title: "AI-assisted analytics", detail: "AI for Data Analysts–certified, and I use AI daily to accelerate analysis while keeping a human review step in every workflow." },
-  { title: "Data quality", detail: "Led enterprise-level Salesforce data validation at N2S, raising team data accuracy to a sustained 98%." },
+  { title: "Data quality", detail: "Evaluated AI datasets and metadata at Appen and developed data validation solutions for reporting accuracy." },
   { title: "Process improvement", detail: "Structured QA workflows and reporting standards that replaced ad hoc, inconsistent processes at every stop." },
   { title: "Stakeholder communication", detail: "Advised C-suite leaders directly at JACCS through executive reports and strategic presentations." },
-  { title: "Continuous learning", detail: "Four certifications completed within weeks of each other while working full-time — the Learning Roadmap on this site is kept current, not a one-time snapshot." },
-  { title: "Leadership", detail: "Led enterprise-level data validation initiatives and coached team members to a consistent, measurable accuracy standard." },
+  { title: "Continuous learning", detail: "Three CV-listed credentials plus AI for Data Analysts completed in 2026 — the Learning Roadmap on this site is kept current, not a one-time snapshot." },
+  { title: "Leadership", detail: "Manage project-based analytics and BI initiatives, translating business requirements into actionable solutions." },
 ];
 
 // ============================================================
@@ -736,3 +695,4 @@ export const blogTopics: BlogTopic[] = [
   { title: "Preparing for Microsoft Fabric", teaser: "What I'm learning as Power BI reporting moves into the wider Fabric platform." },
   { title: "Transitioning Toward Analytics Engineering", teaser: "Why I'm building this specialization deliberately, and what's still missing." },
 ];
+
