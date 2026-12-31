@@ -372,6 +372,22 @@ export const powerPlatformConceptFlow = [
 
 export const additionalCaseStudies = [
   {
+    title: "Australian Logistics Performance Dashboard",
+    status: "Complete" as const,
+    categories: ["Power BI", "Business Intelligence"] as ProjectCategory[],
+    note: "Independent portfolio project · Synthetic Australian logistics data · Deployed to Power BI Service",
+    businessChallenge: "Provide a single, trustworthy view of delivery reliability, customer profitability, and subcontractor performance.",
+    businessSolution: "Built a Power Query cleaning pipeline, five-table star schema, 20 explicit DAX measures, and four report pages with slicers and data-quality checks.",
+    businessOutcome: "Reconciled 1,500 delivery records, AUD 419,380.88 in revenue and 80.35% on-time performance. Deployed the report to Power BI Service; public embedding is restricted by tenant permissions.",
+    description: "End-to-end BI case study using a synthetic 2026 logistics dataset: executive overview, delivery performance, customer intelligence, and subcontractor scorecard. Includes the original four-page Power BI PDF and editable PBIX.",
+    tech: ["Power BI", "Power Query", "DAX", "Star Schema", "Data Quality", "Power BI Service"],
+    links: [
+      { label: "Read case study", href: "/projects/australian-logistics" },
+      { label: "View report PDF", href: "/Australian_Logistics_Performance_Dashboard.pdf" },
+      { label: "Download PBIX", href: "/Australian_Logistics_Performance_Dashboard.pbix" },
+    ],
+  },
+  {
     title: "Healthcare Revenue Dashboard",
     status: "Implemented Workflow" as const,
     categories: ["Business Intelligence"] as ProjectCategory[],
